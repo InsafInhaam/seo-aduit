@@ -1,0 +1,94 @@
+{
+  "url": "https://adorehealthcare.com.au/about-us/",
+  "page_structure": {
+    "h1_count": 1,
+    "h2_to_h6_present": true,
+    "title": {
+      "present": true,
+      "length": 27
+    },
+    "meta_description": {
+      "present": false,
+      "length": 0
+    }
+  },
+  "images": {
+    "total": 23,
+    "missing_alt": [
+      "https://adorehealthcare.com.au/wp-content/uploads/2025/10/expert-aca1e706-6675-4a5f-b3a8-3c1efd05dd6e.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/vector-gradient-2.png",
+      "https://adorehealthcare.com.au/wp-content/uploads/2025/10/smart-view.png",
+      "https://adorehealthcare.com.au/wp-content/uploads/2025/10/goal.png",
+      "https://adorehealthcare.com.au/wp-content/uploads/2025/10/values.png",
+      "https://darkgoldenrod-cobra-677731.hostingersite.com/wp-content/uploads/2024/11/about-bg4.png",
+      "https://darkgoldenrod-cobra-677731.hostingersite.com/wp-content/uploads/2024/11/h3_signature.png",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Adore-Healt-Lighr-1024x183.png",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_204-1.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_213.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_204.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_204-3.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_204-1.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_204-2.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_204.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_204-3.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_204-2.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_204-1.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_213.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_204.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/Screenshot_204-3.jpg",
+      "https://adorehealthcare.com.au/wp-content/uploads/2024/11/vector-gradient-1024x939.png"
+    ],
+    "large_images": [],
+    "broken_images": [
+      "https://darkgoldenrod-cobra-677731.hostingersite.com/wp-content/uploads/2024/11/about-bg4.png",
+      "https://darkgoldenrod-cobra-677731.hostingersite.com/wp-content/uploads/2024/11/h3_signature.png"
+    ]
+  },
+  "links": {
+    "total": 31,
+    "internal": 29,
+    "external": 2,
+    "broken": [],
+    "external_without_noopener": [
+      "https://darkgoldenrod-cobra-677731.hostingersite.com/",
+      "https://darkgoldenrod-cobra-677731.hostingersite.com/contact/"
+    ],
+    "too_many_links": false
+  },
+  "indexing": {
+    "noindex": false,
+    "canonical": "https://adorehealthcare.com.au/about-us/",
+    "robots_txt_accessible": true
+  },
+  "open_graph": {
+    "og:title": {
+      "count": 0,
+      "values": []
+    },
+    "og:description": {
+      "count": 0,
+      "values": []
+    },
+    "og:image": {
+      "count": 0,
+      "values": []
+    },
+    "og:url": {
+      "count": 0,
+      "values": []
+    },
+    "twitter_card_present": false
+  },
+  "schema": {
+    "json_ld_present": true,
+    "types_detected": [
+      "FAQPage"
+    ]
+  },
+  "technical": {
+    "https": true,
+    "html_size_kb": 128.2,
+    "viewport_present": true,
+    "lang_attribute": "en-US"
+  }
+}
